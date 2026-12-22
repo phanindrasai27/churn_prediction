@@ -2,7 +2,7 @@ NOTICE
 
 This repository is not entirely original work.
 
-customer_churn_large_dataset.xlsx and Documentation.docx were not authored here. The MIT license applies to the code only, not to that data or document.
+customer_churn_large_dataset.xlsx is a churn dataset whose source is not recorded in this repository, and Documentation.docx is a supporting document. The MIT license applies to the code only, not to that data or document.
 
 Nothing in this repository grants a license to third-party material it
 contains or depends on. Where a third party's terms apply, those terms govern
