@@ -42,7 +42,7 @@ Five tests: training returns a model that predicts from raw columns, the pickle
 round-trips, an unseen location does not crash the pipeline, the page predicts
 with a trained model, and the page explains what to run when the model file is
 missing. They train on synthetic rows, so no pickle and no network are needed.
-CI runs the same command on Python 3.10 for pushes to `main` and for pull
+CI runs the same command on Python 3.11 for pushes to `main` and for pull
 requests.
 
 ## Files
